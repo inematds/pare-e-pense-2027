@@ -32,22 +32,26 @@ Preencha um sinal que você pode observar e uma resposta por cenário. Use adoç
 | Desigual | Um concorrente automatiza a triagem, mas mantém especialistas nos casos difíceis. | Aprender o fluxo novo, assumir exceções e provar qualidade. |
 | Rápido | O cliente troca de fornecedor e mostra um serviço repetido com preço e qualidade estáveis. | Priorizar uma oferta adjacente, proteger a renda existente e testar demanda antes de investir. |
 
-Escolha uma ação que presta nos três cenários. Defina o limite de tempo e dinheiro que cabe no seu mês. Qual experiência você topa perder se o teste der errado? A resposta deve caber nesse limite.
+Escolha uma ação que funciona nos três cenários. Defina o limite de tempo e dinheiro que cabe no seu mês. Quanto tempo e dinheiro você aceita perder se o teste der errado?
 
 ## 4. Execute por 30 dias
 
 1. **Dias 1–7.** Escolha uma tarefa. Registre a média de três execuções comuns e um indicador de qualidade. Converse com quem recebe o resultado.
 2. **Dias 8–14.** Teste numa cópia, num piloto supervisionado ou em simulação. Defina quem aprova antes de enviar ou agir. Use dados fictícios ou autorizados.
 3. **Dias 15–21.** Repita em pelo menos três casos comparáveis. Registre tempo total incluindo revisão, erros, retrabalho e a reação de quem usa. Guarde um ativo reutilizável que você tenha direito de manter.
-4. **Dias 22–30.** Compare com a linha de base. Continue se o indicador combinado melhorou e o limite de qualidade foi respeitado. Ajuste se a evidência é fraca ou desigual. Pare se piorou a qualidade, estourou o orçamento ou criou risco. Agende a próxima revisão.
+4. **Dias 22–30.** Compare com a linha de base. Continue se a meta de tempo ou resultado foi atingida e todas as exigências de qualidade foram respeitadas. Ajuste se a evidência é fraca ou desigual. Pare se piorou a qualidade, estourou o orçamento ou criou risco. Agende a próxima revisão.
 
 **Meu compromisso em uma linha.** Até ___, vou testar ___ com ___, por no máximo ___ horas e R$ ___, medindo ___. Só vou continuar se ___, desde que ___. Minha primeira ação, no dia ___, será ___.
 
 ## Exemplo preenchido · manutenção predial
 
-Joana leva em média 25 minutos para fazer uma primeira versão de orçamento depois de cada visita (três casos medidos). Ela continua fazendo diagnóstico e conferindo preços e condições. Testa IA só para organizar anotações fictícias ou autorizadas. No cenário de adoção rápida da robótica, observa se clientes de fato passam a contratar rotinas físicas automatizadas e testa uma oferta de diagnóstico e supervisão. Seu ativo é um checklist próprio de visita.
+Joana leva em média 25 minutos para fazer uma primeira versão de orçamento depois de cada visita (três casos medidos). Ela continua fazendo diagnóstico e conferindo preços e condições. Testa IA só para organizar anotações fictícias ou autorizadas. Seu ativo é um checklist próprio de visita.
 
-**Hipótese.** Reduzir a média do orçamento para 18 minutos, com todos os itens obrigatórios e no máximo duas horas totais de preparação. Em três casos parecidos, mediu 17, 19 e 18 minutos, incluindo revisão. Um item veio faltando num caso. **Decisão ilustrativa.** Ajustar e repetir, pois a meta de tempo foi atingida e a exigência de qualidade falhou.
+**Hipótese.** Reduzir a média do orçamento para 18 minutos, com todos os itens obrigatórios e no máximo duas horas para montar e revisar o modelo de rascunho antes dos testes. Em três casos parecidos, mediu 17, 19 e 18 minutos, incluindo revisão. Um item veio faltando num caso. **Decisão ilustrativa.** Ajustar e repetir, pois a meta de tempo foi atingida e a exigência de qualidade falhou.
+
+## Exemplo digital · atendimento
+
+Rafael leva 12 minutos para classificar um pedido e preparar uma resposta. Testa rascunhos com dados fictícios, mede o tempo incluindo revisão e confere se cada resposta indica o prazo certo. Se a meta de 8 minutos for atingida e todos os prazos estiverem corretos, mantém o fluxo. Ele aprova cada envio.
 
 ## Pedido copiável para a IA
 
@@ -59,7 +63,7 @@ Faça duplas. Dê 8 minutos para cada pessoa mapear tarefas e 8 para trocar perg
 
 ## Onde termina a previsão
 
-A janela 2027–2030 veio de uma opinião sobre a trajetória da IA. O estudo da OIT mede exposição de tarefas, e aponta transformação de ocupações como resultado mais provável da IA generativa. A IFR descreve pilotos de humanoides e barreiras como segurança, treinamento, manutenção e viabilidade econômica. Avalie o que está sendo adotado onde você trabalha e trate o resto como cenário. A habilidade de resolver uma tarefa, a decisão de adotar uma máquina e o efeito no emprego são perguntas diferentes.
+A janela 2027–2030 vem do argumento do vídeo que inspirou este kit. O estudo da OIT mede exposição de tarefas, e aponta transformação de ocupações como resultado mais provável da IA generativa. A IFR descreve pilotos de humanoides e barreiras como segurança, treinamento, manutenção e viabilidade econômica. Avalie o que está sendo adotado onde você trabalha e trate o resto como cenário. A habilidade de resolver uma tarefa, a decisão de adotar uma máquina e o efeito no emprego são perguntas diferentes.
 
 - [OIT · índice de exposição ocupacional à IA generativa](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure)
-- [IFR · robôs de serviço e adoção de humanoides](https://ifr.org/ifr-press-releases/news/record-4-million-robots-work-in-factories-around-the-globe)
+- [IFR · robôs de serviço e adoção de humanoides](https://ifr.org/ifr-press-releases/news/breaking-the-billion-unit-barrier)

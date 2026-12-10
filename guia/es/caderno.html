@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cuaderno de trabajo · Pare e pense 2027</title><style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+
+    article.workbook { padding-block: 2rem 4rem; max-width: 840px; }
+    .workbook table { min-width: 520px; }
+    .workbook h2 { margin-top: 2rem; }
+    .workbook p, .workbook li { line-height: 1.65; }
+    @media print { :root { color-scheme: light; } body { background: white; color: black; } .workbook a { color: black; } }
+    </style></head><body><main><article class="wrap workbook">
+    <p><a href="./index.html">← Pare e pense 2027</a></p><h1>Detente y piensa 2027</h1>
+<p><strong>¿Cómo será tu futuro de aquí en adelante?</strong> Si la IA puede hacer parte de tu trabajo y los robots humanoides empiezan a realizar tareas físicas, ¿para qué seguirán necesitando las personas contar contigo? ¿Qué parte de esa respuesta puedes poner a prueba este mes?</p>
+<p>Usa papel, un editor de texto o la <a href="../../kit/tarefas.es.csv">hoja de cálculo</a>. El ejercicio inicial toma unos 30 minutos. La revisión se hace a los 30 días. Puedes hacerlo por tu cuenta, con un colega o en una conversación grupal con personas de la comunidad.</p>
+<h2>1. Piensa en las tareas y en quién depende de ellas</h2>
+<p>Anota cinco tareas que realmente hiciste en los últimos siete días. Para cada una, registra cuánto tiempo te tomó, quién usa el resultado, qué puedes verificar en el momento y qué solo se ve más adelante. Marca si es digital o física. Para terminar, anota quién responde si hay un error, qué espera esa persona de tu presencia y qué señal de cambio puedes observar en tu sector.</p>
+<ul>
+<li><strong>Digital.</strong> Una hoja de cálculo puede quedar lista en segundos. Decidir qué error importa, qué explicar y quién debe actuar requiere contexto.</li>
+<li><strong>Física.</strong> Un robot puede repetir un desplazamiento en un entorno preparado. Visitar un inmueble que no conoces implica gestionar el acceso, sortear obstáculos, cuidar la seguridad, hacer un diagnóstico y llegar a un acuerdo con el cliente.</li>
+<li><strong>Pregunta para el grupo.</strong> Si la tarea pasara a costar la décima parte, ¿qué cambiaría para quien paga? ¿Qué empezaría a exigir esa persona?</li>
+</ul>
+<h2>2. Elige una de las cinco respuestas</h2>
+<div class="tabela-wrap"><table>
+<thead>
+<tr>
+<th>Idea</th>
+<th>Pregunta</th>
+<th>Acción que puedes hacer esta semana</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tareas verificables</td>
+<td>¿Qué parte tiene una respuesta fácil de comprobar?</td>
+<td>Prueba la IA en una copia de una tarea reversible y verifica el resultado con el mismo criterio que usas en el proceso actual.</td>
+</tr>
+<tr>
+<td>Confianza y criterio</td>
+<td>¿Quién te elige, por qué y cómo puedes demostrarlo?</td>
+<td>Documenta un caso con el problema, la decisión y el resultado. Pide autorización antes de divulgarlo.</td>
+</tr>
+<tr>
+<td>Valor humano</td>
+<td>¿En qué momento la presencia, la escucha o la responsabilidad cambian lo que entregas?</td>
+<td>Pregúntales a tres personas cuándo valió la pena la presencia humana y de qué podrían prescindir.</td>
+</tr>
+<tr>
+<td>Activos propios</td>
+<td>¿Qué sigue siendo útil una vez terminado el trabajo?</td>
+<td>Prepara una lista de verificación reutilizable, un portafolio propio o un canal de contacto con el consentimiento de las personas.</td>
+</tr>
+<tr>
+<td>Habilidades con IA</td>
+<td>Si te sobra tiempo, ¿qué vas a ganar con él?</td>
+<td>Reinvierte parte del tiempo en aprender, atender mejor o mejorar la calidad. Reserva tiempo para descansar si eso te ayuda a sostener el ritmo.</td>
+</tr>
+</tbody>
+</table></div>
+<h2>3. Planifica para tres ritmos</h2>
+<p>Anota una señal que puedas observar y una respuesta para cada escenario. Ten en cuenta la adopción en tu región o empresa, el costo total y los resultados que se repiten en condiciones reales. Una demostración aislada sirve como pista.</p>
+<div class="tabela-wrap"><table>
+<thead>
+<tr>
+<th>Ritmo</th>
+<th>Ejemplo de señal</th>
+<th>Mi posible respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lento</td>
+<td>El equipo todavía depende del proceso actual y hay pocas compras en el sector.</td>
+<td>Ahorrar tiempo en una tarea habitual e invertir parte de ese tiempo en atender mejor.</td>
+</tr>
+<tr>
+<td>Desigual</td>
+<td>Un competidor automatiza la clasificación inicial, pero mantiene a especialistas para los casos difíciles.</td>
+<td>Aprender el nuevo proceso, encargarme de las excepciones y demostrar la calidad de mi trabajo.</td>
+</tr>
+<tr>
+<td>Rápido</td>
+<td>El cliente cambia de proveedor y muestra que recibe el mismo servicio repetidamente con un precio y una calidad estables.</td>
+<td>Priorizar un servicio relacionado, proteger mis ingresos actuales y probar la demanda antes de invertir.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Elige una acción que funcione en los tres escenarios. Define cuánto tiempo y dinero puedes dedicarle este mes. ¿Cuánto tiempo y dinero aceptas perder si la prueba sale mal?</p>
+<h2>4. Ponlo en práctica durante 30 días</h2>
+<ol>
+<li><strong>Días 1–7.</strong> Elige una tarea. Registra el tiempo promedio de tres ejecuciones habituales y un indicador de calidad. Habla con quien recibe el resultado.</li>
+<li><strong>Días 8–14.</strong> Haz la prueba en una copia, en un piloto supervisado o en una simulación. Define quién debe dar su aprobación antes de enviar algo o actuar. Usa datos ficticios o autorizados.</li>
+<li><strong>Días 15–21.</strong> Repite la prueba en al menos tres casos comparables. Registra el tiempo total, incluida la revisión, así como los errores, el trabajo que hubo que rehacer y la reacción de quien usa el resultado. Guarda un activo reutilizable que tengas derecho a conservar.</li>
+<li><strong>Días 22–30.</strong> Compara los resultados con la línea de base. Continúa si alcanzaste la meta de tiempo o de resultado y cumpliste todos los requisitos de calidad. Ajusta la prueba si la evidencia es débil o los resultados son dispares. Detente si bajó la calidad, te pasaste del presupuesto o surgió un riesgo. Programa la próxima revisión.</li>
+</ol>
+<p><strong>Mi compromiso en una línea.</strong> A más tardar el <strong><em>, probaré ___ con </em></strong>, con un límite de ___ horas y R$ <strong><em>, y mediré </em></strong>. Solo continuaré si <strong><em>, siempre que </em></strong>. Mi primera acción, el día <strong><em>, será </em></strong>.</p>
+<h2>Ejemplo completo · mantenimiento de edificios</h2>
+<p>Joana tarda en promedio 25 minutos en preparar un primer borrador del presupuesto después de cada visita (midió tres casos). Ella sigue haciendo el diagnóstico y verificando precios y condiciones. Prueba la IA solo para organizar notas ficticias o autorizadas. Su activo es una lista de verificación propia para las visitas.</p>
+<p><strong>Hipótesis.</strong> Reducir a 18 minutos el tiempo promedio de preparación del presupuesto, incluir todos los elementos obligatorios y dedicar como máximo dos horas a preparar y revisar la plantilla del borrador antes de las pruebas. En tres casos similares, registró 17, 19 y 18 minutos, incluida la revisión. En uno de los casos faltó un elemento. <strong>Ejemplo de decisión.</strong> Ajustar y repetir, porque se alcanzó la meta de tiempo y quedó pendiente un requisito de calidad.</p>
+<h2>Ejemplo digital · atención al cliente</h2>
+<p>Rafael tarda 12 minutos en clasificar una solicitud y preparar una respuesta. Prueba borradores con datos ficticios, mide el tiempo incluida la revisión y verifica que cada respuesta indique el plazo correcto. Si alcanza la meta de 8 minutos y todos los plazos son correctos, mantiene el proceso. Él aprueba cada envío.</p>
+<h2>Instrucción para copiar y pegar en la IA</h2>
+<blockquote>
+<p>Ayúdame a preparar mi plan de trabajo para 2027. Pregúntame a qué me dedico, qué cinco tareas hice la semana pasada, qué límites tengo de tiempo y dinero y qué valoran mis clientes o colegas. Distingue las tareas digitales de las físicas y lo que puede verificarse de inmediato de los resultados que solo se ven más adelante. Indica también qué debo aprobar yo. Para cada escenario (lento, desigual y rápido), propón una señal observable en mi sector. Después ayúdame a elegir una acción para los próximos 30 días. Define la línea de base, la métrica, el límite, la persona responsable, la primera acción con fecha y los criterios para continuar, ajustar o detenerme. Señala las hipótesis. Deja que yo tome la decisión.</p>
+</blockquote>
+<h2>Para quienes van a ayudar a otras personas</h2>
+<p>Formen parejas. Da 8 minutos para que cada persona identifique sus tareas y 8 para que se hagan preguntas entre sí. Usa los últimos 14 minutos para que cada persona escriba su compromiso y fije una fecha de revisión. Quien facilita pregunta «¿qué te haría cambiar de opinión?» y recoge solo los compromisos que cada persona quiera compartir.</p>
+<h2>Dónde termina la predicción</h2>
+<p>El período 2027–2030 proviene del planteamiento del video que inspiró este kit. El estudio de la OIT mide la exposición de las tareas a la IA generativa y señala que el resultado más probable es la transformación de las ocupaciones. La IFR describe pruebas piloto con robots humanoides y barreras como la seguridad, la capacitación, el mantenimiento y la viabilidad económica. Evalúa qué se está adoptando donde trabajas y trata el resto como escenarios posibles. La capacidad de resolver una tarea, la decisión de adoptar una máquina y el efecto en el empleo son cuestiones distintas.</p>
+<ul>
+<li><a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure">OIT · índice de exposición ocupacional a la IA generativa</a></li>
+<li><a href="https://ifr.org/ifr-press-releases/news/breaking-the-billion-unit-barrier">IFR · robots de servicio y adopción de robots humanoides</a></li>
+</ul></article></main></body></html>
