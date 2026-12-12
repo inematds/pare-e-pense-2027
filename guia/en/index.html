@@ -243,7 +243,7 @@
   @media (max-width:900px){
     .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
     .publicos{grid-template-columns:1fr}
-    .jeito-l{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}.jeito-l .jl-txt{order:-1}
     .duas{grid-template-columns:1fr}
     .numeros{grid-template-columns:1fr 1fr}
     .menu{display:none}
@@ -268,26 +268,64 @@
     .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
   }
 
+
+/* Guide v2: diagrams use the same layout as the reference. */
+.marca{flex-wrap:wrap}.marca .brand-links{display:inline-flex;align-items:center;gap:7px}
+.jeito-l>*{min-width:0}.diagram{margin:0;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px}
+.diagram figcaption{font:600 .875rem Sora,sans-serif;color:var(--mut);margin-bottom:16px}
+.diagram ol{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+.diagram li{position:relative;padding:12px 16px;border:1px solid var(--dash);border-radius:10px;background:var(--card);font-size:1rem}
+.diagram li+li:before{content:'↓';position:absolute;top:-23px;left:50%;color:var(--amb-t)}
+.diagram li:last-child{border-color:var(--ok)}
+.diagram .controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.diagram button{font:600 .875rem Sora,sans-serif;min-height:44px;padding:8px 14px;background:var(--card);color:var(--txt);border:1px solid var(--dash);border-radius:8px;cursor:pointer}
+.diagram button:disabled{cursor:default;opacity:.7}
+.tabela caption{text-align:left;padding:16px;font:800 1.1rem Sora,sans-serif}
+.tabela-wrap{max-width:100%}.table-hint{margin-top:24px;color:var(--mut);font-size:.875rem}
+.cartoes3 a{overflow-wrap:anywhere}#prova .numeros{grid-template-columns:minmax(0,760px)}
+
+
+.diagram svg{display:block;width:100%;height:auto;margin:0 0 16px;overflow:visible}
+.sv-card{fill:var(--card);stroke:var(--dash);stroke-width:1}
+.sv-blk{fill:var(--dash)}
+.sv-t{fill:var(--txt);font:600 11px Sora,sans-serif}
+.sv-m{fill:var(--mut);font:500 10px Sora,sans-serif}
+.sv-a{fill:var(--amb)}
+.sv-ok{fill:var(--ok);font:700 13px Sora,sans-serif}
+.sv-bad{fill:var(--bad);font:700 13px Sora,sans-serif}
+.sv-okt{fill:var(--ok);font:700 11px Sora,sans-serif}
+.sv-ln{fill:none;stroke:var(--amb);stroke-width:2;stroke-linecap:round}
+.sv-track{stroke:var(--dash);stroke-width:2}
+.sv-ring{fill:none;stroke:var(--ok);stroke-width:2}
+.sv-stamp{fill:var(--card);stroke:var(--ok);stroke-width:2}
+.sv-erro{stroke:var(--bad);stroke-width:2}
+.sv-vivo{stroke:var(--ok);stroke-width:2}
+.sv-livre{fill:var(--amb)}
+
+.fontes{margin-top:30px;font-size:.9rem;color:var(--mut)}
+.fontes a{color:var(--link)}
+.pub .usa a{color:var(--amb-t);font-weight:700}
 </style>
 </head>
 <body>
-<div class="topo"><div class="wrap"><span class="marca"><a class="logo" href="#top">🧭 Pare e pense 2027</a><a class="inema" href="https://inema.club">INEMA.CLUB</a></span><nav class="menu"><a href="#passos">How it works</a><a href="#comecar">In practice</a><a href="#video">Videos</a></nav><span class="lang"><a href="../">PT</a><a href="../en/" class="on" aria-current="page">EN</a><a href="../es/">ES</a></span></div></div>
+<div class="topo"><div class="wrap"><span class="marca"><a class="logo" href="#top">🧭 Pare e pense 2027</a><span class="sep" aria-hidden="true">|</span><span class="brand-links"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep" aria-hidden="true">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span></span><nav class="menu"><a href="#passos">How it works</a><a href="#jeitos">Five questions</a><a href="#importantes">Important questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav><span class="lang"><a href="../">PT</a><a href="../en/" class="on" aria-current="page">EN</a><a href="../es/">ES</a></span></div></div>
 <header class="hero" id="top"><div class="wrap"><div class="h-top">
-<h1><span class="marcao"><span class="nm">Pare e pense 2027</span> <span class="esp">Practical Adaptation Kit</span></span><span class="manchete"><span class="l">Your income could change.</span> <span class="l">What if a robot did part of it?</span> <span class="l"><em>Run a 30-day test.</em></span></span></h1>
+<h1><span class="marcao"><span class="nm">Pare e pense 2027</span> <span class="esp">Practical Adaptation Kit</span></span><span class="manchete"><span class="l">Your income could change.</span> <span class="l">What if AI did your job?</span> <span class="l"><em>Run a 30-day test.</em></span></span></h1>
 <p class="lead">Map out what could change in your work as AI and robots are adopted. Pick one action you can fit into your month and test the results before making any changes that could affect your income.</p></div>
 <figure class="f2"><img src="../assets/banner-en.jpg" alt="Pare e pense 2027" width="1400" height="788"></figure>
-<div class="h-bot"><div class="cta"><a class="btn" href="#comecar">Build my plan</a><a class="btn ghost" href="#video">Watch the videos</a></div><ul class="fatos"><li>✓ Free, no installation required</li><li>✓ Use paper or a spreadsheet</li><li>✓ Test and review in 30 days</li></ul></div>
+<div class="h-bot"><div class="cta"><a class="btn" href="#comecar">Build my plan</a><a class="btn ghost" href="#passos">How it works</a></div><ul class="fatos"><li>✓ Free, no installation required</li><li>✓ Use paper or a spreadsheet</li><li>✓ Test and review in 30 days</li></ul></div>
 <figure class="f1"><img src="../assets/hero.png" alt="Humanoid robot beside a maintenance workbench" width="1100" height="733"></figure></div></header>
 <main>
 <section id="resumo"><div class="wrap"><p class="kicker">In one sentence</p><h2>Make a plan that can hold up in more than one future</h2><p class="frase">Map five tasks, imagine three paces of change, and test one action for 30 days. Use the results to decide what to learn, what to automate, and what part of the work you want to be known for.</p></div></section>
-<section id="quem"><div class="wrap"><p class="kicker">Who it’s for</p><h2>Change looks different depending on your work</h2><div class="publicos"><article class="pub"><h3>You work at a computer</h3><p>Map out what you can check right away and what depends on someone’s response. A report can be ready quickly. Getting the team to act still takes a conversation.</p></article><article class="pub"><h3>You provide a hands-on service</h3><p>Separate routine work from visits where unexpected things happen. Note where being there in person changes the outcome, who is responsible for safety, and what it costs to operate a machine.</p></article></div></div></section>
+<section id="quem"><div class="wrap"><p class="kicker">Who it’s for</p><h2>Change looks different depending on your work</h2><div class="publicos"><article class="pub"><img class="quem-img" src="../assets/quem-computador.jpg" alt="A man writes in a notebook in front of a computer displaying spreadsheets in a small office" loading="lazy" width="760" height="506"><h3>You work at a computer</h3><p>Map out what you can check right away and what depends on someone’s response. A report can be ready quickly. Getting the team to act still takes a conversation.</p><p class="usa">Uses: <a href="#part-1">Question 1</a> and <a href="#part-4">Question 4</a></p></article><article class="pub"><img class="quem-img" src="../assets/quem-servico.jpg" alt="A maintenance technician repairs an air conditioner at a customer's home" loading="lazy" width="760" height="506"><h3>You provide a hands-on service</h3><p>Separate routine work from visits where unexpected things happen. Note where being there in person changes the outcome, who is responsible for safety, and what it costs to operate a machine.</p><p class="usa">Uses: <a href="#part-3">Question 3</a> and <a href="#part-5">Question 5</a></p></article><article class="pub"><img class="quem-img" src="../assets/quem-negocio.jpg" alt="A bakery owner checks the order book behind the counter" loading="lazy" width="760" height="506"><h3>You run a small business</h3><p>Customers are in a hurry, and your competitors already use AI. You want to decide where it helps without losing what keeps customers coming back.</p><p class="usa">Uses: <a href="#part-2">Question 2</a></p></article></div></div></section>
 <section id="passos"><div class="wrap"><figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="How it works" width="1400" height="788"></figure><hr class="risco"><p class="kicker">How it works</p><h2>From question to decision in three steps</h2><div class="passos"><article class="passo"><header><span class="n">1</span><h3>Think in terms of tasks</h3></header><p>List five tasks from your week. Who uses the result? What can you check right away? Who is accountable if something goes wrong?</p></article><article class="passo"><header><span class="n">2</span><h3>Plan for three paces of change</h3></header><p>Write down one sign each of slow, uneven, and rapid adoption in your field. Pick an action that helps in all three cases and set limits on time and cost.</p></article><article class="passo"><header><span class="n">3</span><h3>Do it, measure it, and review it</h3></header><p>Record a baseline. Run the test in three comparable cases. On day 30, decide whether to continue, adjust, or stop.</p></article></div></div></section>
-<section id="jeitos"><div class="wrap"><p class="kicker">Five questions</p><h2>What do you want to strengthen?</h2><div class="jeitos-l"><article class="bloco"><h3>What has a clear right answer?</h3><p>Try AI on a copy of a task you can undo and compare it with the result you usually get.</p></article><article class="bloco"><h3>Why would someone choose you?</h3><p>Show a decision you made and what came of it. Get permission before publishing a case study.</p></article><article class="bloco"><h3>When does being there matter?</h3><p>Ask the client when they need someone to listen, be there in person, or take responsibility for the service.</p></article><article class="bloco"><h3>What do you keep after delivering the work?</h3><p>Keep your own checklist, a way to stay in touch with people who have agreed to it, or a portfolio of work you have permission to share.</p></article><article class="bloco"><h3>What can you do with the time you save?</h3><p>Use some of it to learn, improve your work, or maintain a pace you can sustain.</p></article></div></div></section>
-<section id="importantes"><div class="wrap"><p class="kicker">Important questions</p><h2>How should I think about 2027?</h2><details><summary>When does a demo turn into real work?</summary><p>Technical capability, adoption, and the impact on jobs are separate questions. Track costs, maintenance, safety, and repeat use where you work.</p></details><details><summary>How do you know if the test worked?</summary><p>In a simulation, Joana cut her time from 25 to 18 minutes per quote, including review, but left out one item in one case. She would adjust her approach and run the test again.</p></details><p><a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure">OIT / ILO · 2025</a> · <a href="https://ifr.org/ifr-press-releases/news/breaking-the-billion-unit-barrier">IFR · World Robotics 2026</a></p></div></section>
-<section id="precisa"><div class="wrap"><p class="kicker">Before you start</p><h2>Set aside half an hour to think</h2><p class="sub">The video behind this kit proposes 2027–2030 as a scenario. Set aside half an hour, choose a reversible task and decide how much time and money you can spend.</p></div></section>
-<section id="comecar"><div class="wrap"><p class="kicker">In practice</p><h2>Write down your first commitment</h2><ol class="tres"><li>Start with three tasks on paper. Use the spreadsheet for the full map. Write down who uses the result and who is responsible if something goes wrong.</li><li>To use AI, copy the prompt into your AI app. Save your commitment in a note and schedule a review for day 30.</li></ol><p class="cta"><a class="btn" href="caderno.html">Workbook</a><a class="btn ghost" href="../../kit/tarefas.en.csv" download>Task map</a></p><div class="pedido"><div class="pedido-barra"><button class="btn" id="copiar" type="button">Copy</button></div><pre id="pedidoTxt">Help me build my work plan for 2027. Ask about my occupation, five tasks I did last week, my time and budget constraints, and what my clients or colleagues value. Distinguish digital tasks from physical ones, identify what I can verify immediately and what only becomes clear later, and flag what I need to approve. For the slow, uneven, and fast scenarios, suggest one sign I can observe in my industry. Then help me choose one action to test over 30 days. Include a baseline, a metric, a limit, the person responsible, a first action with a date, and criteria for continuing, adjusting, or stopping. Flag any assumptions. Let me make the decision.</pre></div><p class="mut" id="aviso" role="status"></p></div></section>
-<section id="video"><div class="wrap"><p class="kicker">Videos</p><h2>How to use the kit</h2><p id="video-status">The video and Shorts will appear here once they’re published on the INEMA channels.</p><!-- VIDEO: lives3 16:9 e Shorts lives1, lives3, lives4 --></div></section>
-<section id="perguntas"><div class="wrap"><p class="kicker">Questions</p><h2>What else should you know?</h2><details><summary>Do I need to change careers now?</summary><p>Start by looking at your tasks and trying out a related skill. Watch demand and track your results before making a major change.</p></details><details><summary>Do I need to use AI for the exercise?</summary><p>You can fill everything out on your own or with a partner. The prompt you can copy helps organize the questions.</p></details></div></section>
+<section id="jeitos"><div class="wrap"><p class="kicker">Five questions</p><h2>What do you want to strengthen?</h2><div class="jeitos-l"><article class="jeito-l"><figure class="diagram" data-diagram data-cena="gabarito" aria-labelledby="part-1"><figcaption>Illustrative example</figcaption><svg viewBox="0 0 320 150" aria-hidden="true" focusable="false"><text x="70" y="16" text-anchor="middle" class="sv-m">Typical result</text><text x="250" y="16" text-anchor="middle" class="sv-m">AI version</text><rect x="20" y="28" width="100" height="15" rx="3" class="sv-card"/><rect data-k="r" x="200" y="28" width="100" height="15" rx="3" class="sv-card"/><text data-k="m" x="160" y="40" text-anchor="middle" class="sv-ok">✓</text><rect x="20" y="50" width="100" height="15" rx="3" class="sv-card"/><rect data-k="r" x="200" y="50" width="100" height="15" rx="3" class="sv-card"/><text data-k="m" x="160" y="62" text-anchor="middle" class="sv-ok">✓</text><rect x="20" y="72" width="100" height="15" rx="3" class="sv-card"/><rect data-k="r" x="200" y="72" width="100" height="15" rx="3" class="sv-card"/><text data-k="m" x="160" y="84" text-anchor="middle" class="sv-bad">✗</text><rect x="20" y="94" width="100" height="15" rx="3" class="sv-card"/><rect data-k="r" x="200" y="94" width="100" height="15" rx="3" class="sv-card"/><text data-k="m" x="160" y="106" text-anchor="middle" class="sv-ok">✓</text><line data-k="scan" x1="10" x2="310" y1="26" y2="26" class="sv-ln"/><text data-k="fim" x="160" y="140" text-anchor="middle" class="sv-t">You review · 1 difference</text></svg><ol><li>Original task → copy</li><li>AI prepares a version</li><li>You check against the reference</li></ol><div class="controls"><button type="button" data-pause aria-pressed="false">Pause</button><button type="button" data-replay>Replay</button></div></figure><div class="jl-txt"><p class="num">Question 1</p><h3 id="part-1">What has a clear right answer?</h3><p class="bom">Try AI on a copy of a task you can undo and compare it with the result you usually get.</p></div></article><article class="jeito-l"><figure class="diagram" data-diagram data-cena="confianca" aria-labelledby="part-2"><figcaption>Illustrative example</figcaption><svg viewBox="0 0 320 150" aria-hidden="true" focusable="false"><rect x="8" y="40" width="100" height="50" rx="8" class="sv-card"/><text x="58" y="69" text-anchor="middle" class="sv-t">Your decision</text><line data-k="arr" x1="112" y1="65" x2="146" y2="65" pathLength="1" class="sv-ln"/><polygon data-k="head" points="146,59 156,65 146,71" class="sv-a"/><rect x="160" y="14" width="152" height="100" rx="8" class="sv-card"/><text x="236" y="30" text-anchor="middle" class="sv-m">Result</text><rect data-k="bar" x="178" y="106" width="20" height="0" rx="2" class="sv-a"/><rect data-k="bar" x="210" y="106" width="20" height="0" rx="2" class="sv-a"/><rect data-k="bar" x="242" y="106" width="20" height="0" rx="2" class="sv-a"/><rect data-k="bar" x="274" y="106" width="20" height="0" rx="2" class="sv-a"/><g data-k="stamp"><rect x="-95" y="-13" width="190" height="26" rx="6" class="sv-stamp"/><text x="0" y="4" text-anchor="middle" class="sv-okt">✓ Approved for publishing</text></g></svg><ol><li>Client’s problem</li><li>Your decision → outcome</li><li>Permission before publishing</li></ol><div class="controls"><button type="button" data-pause aria-pressed="false">Pause</button><button type="button" data-replay>Replay</button></div></figure><div class="jl-txt"><p class="num">Question 2</p><h3 id="part-2">Why would someone choose you?</h3><p class="bom">Show a decision you made and what came of it. Get permission before publishing a case study.</p></div></article><article class="jeito-l"><figure class="diagram" data-diagram data-cena="presenca" aria-labelledby="part-3"><figcaption>Illustrative example</figcaption><svg viewBox="0 0 320 150" aria-hidden="true" focusable="false"><line x1="40" y1="64" x2="280" y2="64" class="sv-track"/><circle data-k="no" cx="40" cy="64" r="9" class="sv-card"/><text x="40" y="96" text-anchor="middle" class="sv-m">Request</text><circle data-k="no" cx="160" cy="64" r="9" class="sv-card"/><text x="160" y="96" text-anchor="middle" class="sv-m">Listening</text><circle data-k="no" cx="280" cy="64" r="9" class="sv-card"/><text x="280" y="96" text-anchor="middle" class="sv-m">Delivery</text><circle data-k="ring" cx="160" cy="64" r="10" class="sv-ring"/><circle data-k="ring" cx="160" cy="64" r="10" class="sv-ring"/><g data-k="pess" transform="translate(160 26)"><circle cx="0" cy="-6" r="6" class="sv-a"/><path d="M-10 12 Q0 -2 10 12 Z" class="sv-a"/></g><circle data-k="dot" cx="40" cy="64" r="6" class="sv-a"/><text data-k="cap" x="160" y="132" text-anchor="middle" class="sv-t">Being present matters here</text></svg><ol><li>Client describes the need</li><li>You listen and are present</li><li>Responsibility for the service is clear</li></ol><div class="controls"><button type="button" data-pause aria-pressed="false">Pause</button><button type="button" data-replay>Replay</button></div></figure><div class="jl-txt"><p class="num">Question 3</p><h3 id="part-3">When does being there matter?</h3><p class="bom">Ask the client when they need someone to listen, be there in person, or take responsibility for the service.</p></div></article><article class="jeito-l"><figure class="diagram" data-diagram data-cena="ativos" aria-labelledby="part-4"><figcaption>Illustrative example</figcaption><svg viewBox="0 0 320 150" aria-hidden="true" focusable="false"><g data-k="ent"><rect x="12" y="10" width="92" height="32" rx="6" class="sv-card"/><text x="58" y="30" text-anchor="middle" class="sv-t">Delivery 1</text></g><g data-k="ent"><rect x="114" y="10" width="92" height="32" rx="6" class="sv-card"/><text x="160" y="30" text-anchor="middle" class="sv-t">Delivery 2</text></g><g data-k="ent"><rect x="216" y="10" width="92" height="32" rx="6" class="sv-card"/><text x="262" y="30" text-anchor="middle" class="sv-t">Delivery 3</text></g><line data-k="ln" x1="58" y1="44" x2="130" y2="84" pathLength="1" class="sv-ln"/><line data-k="ln" x1="160" y1="44" x2="160" y2="84" pathLength="1" class="sv-ln"/><line data-k="ln" x1="262" y1="44" x2="190" y2="84" pathLength="1" class="sv-ln"/><rect data-k="lista" x="80" y="86" width="160" height="54" rx="8" class="sv-card"/><text x="160" y="106" text-anchor="middle" class="sv-t">Your own checklist</text><text data-k="cnt" x="160" y="128" text-anchor="middle" class="sv-m" data-label="Reused"></text></svg><ol><li>Work delivered</li><li>You keep your checklist</li><li>Next delivery reuses the checklist</li></ol><div class="controls"><button type="button" data-pause aria-pressed="false">Pause</button><button type="button" data-replay>Replay</button></div></figure><div class="jl-txt"><p class="num">Question 4</p><h3 id="part-4">What do you keep after delivering the work?</h3><p class="bom">Keep your own checklist, a way to stay in touch with people who have agreed to it, or a portfolio of work you have permission to share.</p></div></article><article class="jeito-l"><figure class="diagram" data-diagram data-cena="tempo" aria-labelledby="part-5"><figcaption>Illustrative example</figcaption><svg viewBox="0 0 320 150" aria-hidden="true" focusable="false"><text x="10" y="28" class="sv-m">Before</text><text x="10" y="60" class="sv-m">After</text><rect x="70" y="16" width="20" height="16" rx="3" class="sv-blk"/><rect x="94" y="16" width="20" height="16" rx="3" class="sv-blk"/><rect x="118" y="16" width="20" height="16" rx="3" class="sv-blk"/><rect x="142" y="16" width="20" height="16" rx="3" class="sv-blk"/><rect x="166" y="16" width="20" height="16" rx="3" class="sv-blk"/><rect x="190" y="16" width="20" height="16" rx="3" class="sv-blk"/><rect x="214" y="16" width="20" height="16" rx="3" class="sv-blk"/><rect x="238" y="16" width="20" height="16" rx="3" class="sv-blk"/><rect x="262" y="16" width="20" height="16" rx="3" class="sv-blk"/><rect x="286" y="16" width="20" height="16" rx="3" class="sv-blk"/><rect data-k="cesta" x="22" y="102" width="76" height="26" rx="6" class="sv-card"/><text x="60" y="145" text-anchor="middle" class="sv-m">Learn</text><rect data-k="cesta" x="122" y="102" width="76" height="26" rx="6" class="sv-card"/><text x="160" y="145" text-anchor="middle" class="sv-m">Improve</text><rect data-k="cesta" x="222" y="102" width="76" height="26" rx="6" class="sv-card"/><text x="260" y="145" text-anchor="middle" class="sv-m">Rest</text><rect data-k="b" x="70" y="48" width="20" height="16" rx="3" class="sv-blk"/><rect data-k="b" x="94" y="48" width="20" height="16" rx="3" class="sv-blk"/><rect data-k="b" x="118" y="48" width="20" height="16" rx="3" class="sv-blk"/><rect data-k="b" x="142" y="48" width="20" height="16" rx="3" class="sv-blk"/><rect data-k="b" x="166" y="48" width="20" height="16" rx="3" class="sv-blk"/><rect data-k="b" x="190" y="48" width="20" height="16" rx="3" class="sv-blk"/><rect data-k="b" x="214" y="48" width="20" height="16" rx="3" class="sv-blk"/><rect data-k="b" x="238" y="48" width="20" height="16" rx="3" class="sv-blk"/><rect data-k="b" x="262" y="48" width="20" height="16" rx="3" class="sv-blk"/><rect data-k="b" x="286" y="48" width="20" height="16" rx="3" class="sv-blk"/><text data-k="cap" x="160" y="88" text-anchor="middle" class="sv-t">Time saved</text></svg><ol><li>Time saved</li><li>You choose where to reinvest it</li><li>Learn · improve · rest</li></ol><div class="controls"><button type="button" data-pause aria-pressed="false">Pause</button><button type="button" data-replay>Replay</button></div></figure><div class="jl-txt"><p class="num">Question 5</p><h3 id="part-5">What can you do with the time you save?</h3><p class="bom">Use some of it to learn, improve your work, or maintain a pace you can sustain.</p></div></article></div><p class="table-hint" id="table-hint">On mobile, swipe the table sideways ↔</p><div class="tabela-wrap" tabindex="0" role="region" aria-labelledby="compare" aria-describedby="table-hint"><table class="tabela"><caption id="compare">Compare the five questions</caption><thead><tr><th scope="col">Focus</th><th scope="col">When to use it</th><th scope="col">What to keep</th></tr></thead><tbody><tr><th scope="row">Verifiable tasks</th><td>You can check the result</td><td>Comparison with the usual result</td></tr><tr><th scope="row">Trust</th><td>You want to show why people choose your work</td><td>Decision and outcome, with permission</td></tr><tr><th scope="row">Presence</th><td>Listening or responsibility changes the delivery</td><td>The need described by the client</td></tr><tr><th scope="row">Your own assets</th><td>You want to reuse what you have produced</td><td>Your own reusable checklist</td></tr><tr><th scope="row">Time saved</th><td>A task now takes less time</td><td>A choice to learn, improve, or rest</td></tr></tbody></table></div></div></section>
+<section id="importantes"><div class="wrap"><p class="kicker">Important questions</p><h2>How should I think about 2027?</h2><div class="questao"><h3 class="q-tit"><span>1</span>When does a demo turn into real work?</h3><p class="sub">Technical capability, adoption, and the impact on jobs are separate questions. Track costs, maintenance, safety, and repeat use where you work.</p><p class="analogia"><b>As in everyday life:</b> a robot folding clothes in a video is still a long way from a working laundry service. What matters is the cost, the maintenance, and who's responsible when it breaks down.</p><p class="fontes">Sources: <a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure">ILO · 2025</a> · <a href="https://ifr.org/ifr-press-releases/news/breaking-the-billion-unit-barrier">IFR · World Robotics 2026</a></p></div><div class="questao"><h3 class="q-tit"><span>2</span>How do you know if the test worked?</h3><p class="sub">Compare with your baseline using the same type of case and including review time.</p><p class="analogia"><b>Example (simulation):</b> Joana went from 25 to 18 minutes per quote, including review time, but one quote was missing an item. She adjusts her request and runs the test again before deciding.</p></div></div></section>
+<section id="precisa"><div class="wrap"><p class="kicker">Before you start</p><h2>Set aside half an hour to think</h2><p class="sub">2027–2030 is a scenario, not a forecast. Set aside half an hour, choose a reversible task and decide how much time and money you can spend.</p></div></section>
+<section id="comecar"><div class="wrap"><p class="kicker">In practice</p><h2>Write down your first commitment</h2><ol class="tres"><li>Start with three tasks on paper. Use the spreadsheet for the full map. Write down who uses the result and who is responsible if something goes wrong.</li><li>To use AI, copy the prompt into your AI app. Save your commitment in a note and schedule a review for day 30.</li></ol><p class="cta"><a class="btn" href="caderno.html">Workbook</a><a class="btn ghost" href="../../kit/tarefas.en.csv" download>Task map</a></p><div class="pedido"><div class="pedido-barra"><button class="btn" id="copiar" type="button">Copy</button></div><pre id="pedidoTxt">Help me build my work plan for 2027. Ask about my occupation, five tasks I did last week, my time and budget constraints, and what my clients or colleagues value. Distinguish digital tasks from physical ones, identify what I can verify immediately and what only becomes clear later, and flag what I need to approve. For the slow, uneven, and fast scenarios, suggest one sign I can observe in my industry. Then help me choose one action to test over 30 days. Include a baseline, a metric, a limit, the person responsible, a first action with a date, and criteria for continuing, adjusting, or stopping. Flag any assumptions. Let me make the decision.</pre></div><p class="mut" id="aviso" role="status"></p><div class="cartoes3"><div class="bloco"><h3>Want to use it without installing?</h3><p><a href="caderno.html">Open the workbook in this browser.</a></p></div><div class="bloco"><h3>Where to download?</h3><p>The workbook and task map are in the repository. There is no installer: use the files on paper or in a spreadsheet.</p><p><a href="https://github.com/inematds/pare-e-pense-2027" target="_blank" rel="noopener">github.com/inematds/pare-e-pense-2027</a></p></div><div class="bloco"><h3>Technical details?</h3><p>See the README for how to use the kit materials. <a href="https://github.com/inematds/pare-e-pense-2027/blob/main/README.en.md" target="_blank" rel="noopener">README</a></p></div></div></div></section>
+<!-- VIDEO: reexibir a seção (tirar hidden), o item do menu e o botão do topo quando os vídeos forem publicados --><section id="video" hidden><div class="wrap"><p class="kicker">Videos</p><h2>How to use the kit</h2><p id="video-status">The video and Shorts will appear here once they’re published on the INEMA channels.</p><!-- VIDEO: lives3 16:9 e Shorts lives1, lives3, lives4 --></div></section>
+<section id="prova"><div class="wrap"><p class="kicker">Measured</p><h2>AI exposure is not a prediction of job losses</h2><div class="numeros"><div class="numero"><b>1 in 4</b><span>workers worldwide are in occupations with some exposure to generative AI, according to the ILO’s 2025 estimate.</span></div></div><p class="sub">The study measures task exposure. It does not measure job losses or this kit’s results; it identifies job transformation as the most likely impact.</p><p class="sub"><a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure" target="_blank" rel="noopener">Source: ILO, study published on 20 May 2025.</a></p></div></section>
+<section id="perguntas"><div class="wrap"><p class="kicker">Questions</p><h2>What else should you know?</h2><div class="faq"><details><summary>Do I need to change careers now?</summary><p>Start by looking at your tasks and trying out a related skill. Watch demand and track your results before making a major change.</p></details><details><summary>Do I need to use AI for the exercise?</summary><p>You can fill everything out on your own or with a partner. The prompt you can copy helps organize the questions.</p></details></div></div></section>
 <section class="fecho"><div class="wrap"><h2>Who will turn to you when part of your work changes?</h2><p>The kit is free to use online at inema.club.</p><div class="cta"><a class="btn" href="#comecar">Build my plan</a></div></div></section>
 </main>
 <footer><div class="wrap"><nav><span>Pare e pense 2027</span><a class="inema" href="https://inema.club">INEMA.CLUB</a><a href="https://github.com/inematds/pare-e-pense-2027">GitHub</a></nav><button class="tema" id="tema" type="button">Light theme</button></div></footer>
@@ -324,5 +362,106 @@ document.querySelector('#copiar').addEventListener('click', async () => {
     }
   }
 });
+</script>
+
+<script>
+/* Um loop requestAnimationFrame. Cada pergunta tem a sua cena (data-cena): a ação dura 7,6 s
+   e o quadro final fica 3,4 s. Fora da tela ou aba oculta pausa; movimento reduzido mostra o final. */
+(() => {
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const ACAO = 7600, CICLO = 11000;
+  const seg = (p, a, b) => Math.max(0, Math.min(1, (p - a) / (b - a)));
+  const ease = q => q < .5 ? 2 * q * q : 1 - Math.pow(-2 * q + 2, 2) / 2;
+  const all = (s, k) => [...s.el.querySelectorAll(`[data-k="${k}"]`)];
+  const one = (s, k) => s.el.querySelector(`[data-k="${k}"]`);
+  const show = (el, q) => { el.style.opacity = String(q); };
+  const C = {
+    gabarito(s, p) {
+      const sy = 26 + seg(p, .35, .75) * 92;
+      all(s, 'r').forEach((r, i) => {
+        const q = ease(seg(p, .04 + i * .06, .22 + i * .06));
+        r.setAttribute('transform', `translate(${(1 - q) * 40} 0)`); show(r, q);
+        const visto = p >= .75 || sy >= 35 + i * 22;
+        show(all(s, 'm')[i], visto ? 1 : 0);
+        r.classList.toggle('sv-erro', i === 2 && visto);
+      });
+      const sc = one(s, 'scan'); sc.setAttribute('y1', sy); sc.setAttribute('y2', sy);
+      show(sc, p > .33 && p < .77 ? 1 : 0);
+      show(one(s, 'fim'), seg(p, .78, .88));
+    },
+    confianca(s, p) {
+      const a = one(s, 'arr'); a.style.strokeDasharray = '1'; a.style.strokeDashoffset = String(1 - ease(seg(p, .04, .22)));
+      show(one(s, 'head'), seg(p, .18, .24));
+      const alvo = [22, 38, 54, 72];
+      all(s, 'bar').forEach((b, i) => { const h = alvo[i] * ease(seg(p, .26 + i * .07, .4 + i * .07)); b.setAttribute('y', 106 - h); b.setAttribute('height', h); });
+      const q = ease(seg(p, .72, .84)), st = one(s, 'stamp');
+      st.setAttribute('transform', `translate(160 134) scale(${1.5 - .5 * q}) rotate(${-5 * q})`); show(st, q);
+    },
+    presenca(s, p, t, final) {
+      one(s, 'dot').setAttribute('cx', 40 + 120 * ease(seg(p, .04, .3)) + 120 * ease(seg(p, .62, .86)));
+      const aqui = p >= .3;
+      show(one(s, 'pess'), seg(p, .28, .36));
+      all(s, 'no')[1].classList.toggle('sv-vivo', aqui);
+      all(s, 'ring').forEach((r, i) => {
+        const f = final ? .5 : ((t + i * 700) % 1400) / 1400;
+        r.setAttribute('r', 10 + f * 24); show(r, aqui ? (final ? .5 : 1 - f) : 0);
+      });
+      show(one(s, 'cap'), seg(p, .34, .44));
+    },
+    ativos(s, p) {
+      let n = 0;
+      all(s, 'ent').forEach((e, i) => {
+        const q = ease(seg(p, .04 + i * .24, .14 + i * .24));
+        e.setAttribute('transform', `translate(0 ${(1 - q) * -10})`); show(e, q);
+        const l = all(s, 'ln')[i], d = seg(p, .12 + i * .24, .22 + i * .24);
+        l.style.strokeDasharray = '1'; l.style.strokeDashoffset = String(1 - d);
+        if (d >= 1) n++;
+      });
+      const c = one(s, 'cnt'); c.textContent = n ? `${c.dataset.label} ×${n}` : '';
+      one(s, 'lista').classList.toggle('sv-vivo', n > 0);
+    },
+    tempo(s, p) {
+      const alvo = [[30, 107], [54, 107], [146, 107], [246, 107]];
+      all(s, 'b').forEach((b, i) => {
+        if (i < 6) return;
+        const k = i - 6, livre = p >= .2;
+        b.classList.toggle('sv-livre', livre);
+        const q = ease(seg(p, .36 + k * .1, .56 + k * .1));
+        const x0 = 70 + i * 24, y0 = 48;
+        b.setAttribute('transform', `translate(${(alvo[k][0] - x0) * q} ${(alvo[k][1] - y0) * q})`);
+      });
+      show(one(s, 'cap'), seg(p, .22, .32));
+      all(s, 'cesta').forEach((c, i) => c.classList.toggle('sv-vivo', p >= [.56, .76, .86][i]));
+    }
+  };
+  const scenes = [...document.querySelectorAll('[data-diagram]')].map(el => ({el, cena: C[el.dataset.cena], nodes:[...el.querySelectorAll('li')], pause:el.querySelector('[data-pause]'), replay:el.querySelector('[data-replay]'), t:0, visible:false, playing:true}));
+  let frame = 0, last = 0;
+  function draw(s, final = false) {
+    const p = final ? 1 : Math.min(1, s.t / ACAO);
+    s.nodes.forEach((node, i) => {
+      const q = final ? 1 : seg(p, [0, .35, .72][i] ?? 0, ([0, .35, .72][i] ?? 0) + .08);
+      node.style.opacity = String(.3 + .7 * q);
+    });
+    if (s.cena) s.cena(s, p, s.t, final);
+  }
+  function active(s){return s.visible&&s.playing&&!motion.matches&&!document.hidden;}
+  function kick(){if(!frame&&scenes.some(active)){last=performance.now();frame=requestAnimationFrame(tick);}}
+  function tick(now){frame=0;const dt=Math.min(64,now-last);last=now;
+    scenes.forEach(s=>{if(active(s)){s.t=(s.t+dt)%CICLO;draw(s);}});
+    if(scenes.some(active))frame=requestAnimationFrame(tick);
+  }
+  function preference(){
+    if(frame)cancelAnimationFrame(frame);frame=0;
+    scenes.forEach(s=>{s.t=0;s.playing=true;s.pause.disabled=motion.matches;s.pause.setAttribute('aria-pressed','false');draw(s,motion.matches);});kick();
+  }
+  scenes.forEach(s=>{
+    s.pause.addEventListener('click',()=>{s.playing=false;s.pause.setAttribute('aria-pressed','true');});
+    s.replay.addEventListener('click',()=>{s.t=0;s.playing=true;s.pause.setAttribute('aria-pressed','false');draw(s,motion.matches);kick();});
+  });
+  if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{scenes.find(s=>s.el===e.target).visible=e.isIntersecting;});kick();},{threshold:.15});scenes.forEach(s=>observer.observe(s.el));}
+  else scenes.forEach(s=>s.visible=true);
+  document.addEventListener('visibilitychange',kick);
+  motion.addEventListener('change',preference);preference();
+})();
 </script>
 </body></html>
