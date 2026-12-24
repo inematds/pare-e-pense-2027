@@ -9,6 +9,25 @@
 - [Caderno preenchível](kit/CADERNO.md)
 - [Mapa de tarefas em CSV](kit/tarefas.csv)
 
+## O que vem no kit
+
+Este kit serve para você mapear suas tarefas, pensar em três ritmos de mudança com IA e robôs e testar uma ação por 30 dias antes de mexer na sua renda. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Caderno de trabalho](kit/CADERNO.md)**: guia você da lista de cinco tarefas até um compromisso escrito, com limite de horas e de dinheiro.
+- **[Mapa de tarefas](kit/tarefas.csv)**: organiza cada tarefa na planilha: minutos, quem usa, o que conferir, quem responde por erro e próximo teste.
+- **[Cinco ideias para escolher](kit/CADERNO.md)**: traz uma pergunta e uma ação para esta semana sobre tarefas, confiança, valor humano, ativos próprios e IA.
+- **[Quadro dos três ritmos](kit/CADERNO.md)**: mostra sinais de mudança lenta, desigual e rápida, e pede uma ação que funcione nos três casos.
+- **[Plano de 30 dias](kit/CADERNO.md)**: divide o teste em quatro etapas e diz quando continuar, ajustar ou parar.
+- **[Pedido pronto para a IA](kit/CADERNO.md)**: orienta a sua IA a fazer perguntas e ajudar a montar o plano, deixando a decisão com você.
+
+**O que vem junto**
+
+- **[Dois exemplos ilustrativos](kit/CADERNO.md)**: mostram o teste num orçamento de manutenção e num atendimento, com tempo, meta e critério de qualidade.
+- **[Roteiro para fazer em dupla](kit/CADERNO.md)**: divide meia hora entre mapear tarefas, trocar perguntas e escrever o compromisso de cada pessoa.
+- **[Versões em inglês e espanhol](kit)**: trazem o caderno e o mapa de tarefas nos dois idiomas, para usar ou compartilhar.
+
 ## O processo, do início ao fim
 
 1. 🧠 Abra o caderno e liste cinco tarefas feitas nos últimos sete dias.
