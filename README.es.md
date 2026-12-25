@@ -10,6 +10,13 @@ Un kit gratuito para que trabajadores y pequeños negocios reflexionen sobre los
 - [Cuaderno de trabajo](kit/CADERNO.es.md)
 - [Mapa de tareas](kit/tarefas.es.csv)
 
+## Cuánto cuesta
+
+La guía, el cuaderno y la hoja de cálculo son gratuitos, y puedes hacer todo en papel, sin IA. Si quieres usar IA, pegas la solicitud lista en la aplicación que ya tienes y aplica el límite o el precio de tu plan: revísalo en el sitio oficial. El kit no cobra por uso.
+
+- **🧠 IA:** Opcional. Hace preguntas, ayuda a armar el plan y puede preparar borradores en la prueba de 30 días. Consume el límite del plan que ya usas.
+- **⚙️ Programa, sin IA:** La guía se abre en el navegador. El cuaderno y el mapa de tareas funcionan en papel, en un editor de texto o en una hoja de cálculo, sin instalar nada y sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a identificar tus tareas, imaginar tres ritmos de cambio con IA y robots y probar una acción durante 30 días antes de tocar tus ingresos. Para eso, recibes lo siguiente:

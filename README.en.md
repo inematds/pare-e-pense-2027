@@ -10,6 +10,13 @@ A free kit for workers and small businesses to think through changes in AI and r
 - [Workbook](kit/CADERNO.en.md)
 - [Task map](kit/tarefas.en.csv)
 
+## How much it costs
+
+The guide, the workbook, and the spreadsheet are free, and you can do everything on paper, without AI. If you want to use AI, you paste the ready-made prompt into the app you already have, and your plan's limit or price applies: check the official site. The kit doesn't charge for use.
+
+- **🧠 AI:** Optional. It asks questions, helps you build the plan, and can prepare drafts during the 30-day test. It uses the limit of the plan you already have.
+- **⚙️ Software, no AI:** The guide opens in your browser. The workbook and the task map work on paper, in a text editor, or in a spreadsheet, with nothing to install and no AI usage.
+
 ## What’s in the kit
 
 This kit helps you map your tasks, think through three paces of change with AI and robots, and test one action for 30 days before making changes to your income. Here’s what you get:

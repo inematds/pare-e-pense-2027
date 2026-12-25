@@ -9,6 +9,13 @@
 - [Caderno preenchível](kit/CADERNO.md)
 - [Mapa de tarefas em CSV](kit/tarefas.csv)
 
+## Quanto custa
+
+O guia, o caderno e a planilha são gratuitos, e dá para fazer tudo no papel, sem IA. Se quiser usar IA, você cola o pedido pronto no aplicativo que já tem e vale o limite ou o preço do seu plano: confira no site oficial. O kit não cobra por uso.
+
+- **🧠 IA:** Opcional. Faz perguntas, ajuda a montar o plano e pode preparar rascunhos no teste de 30 dias. Gasta o limite do plano que você já usa.
+- **⚙️ Programa, sem IA:** O guia abre no navegador. O caderno e o mapa de tarefas funcionam no papel, num editor de texto ou numa planilha, sem instalar nada e sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para você mapear suas tarefas, pensar em três ritmos de mudança com IA e robôs e testar uma ação por 30 dias antes de mexer na sua renda. Para isso, você recebe:
